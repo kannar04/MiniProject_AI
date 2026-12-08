@@ -1,3 +1,4 @@
 node_modules/
 build/*.docx
 build/*.pdf
+/hinh1.html
